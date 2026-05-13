@@ -1,0 +1,17 @@
+# Build folders
+bin/
+obj/
+
+# Playwright files
+playwright-report/
+test-results/
+
+# Screenshots & Reports
+Screenshots/
+Reports/
+
+# VS / Ri.DS_Store
+
+# User files
+*.user
+*.suo

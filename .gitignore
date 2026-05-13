@@ -1,0 +1,15 @@
+# Build folders
+bin/
+obj/
+
+# Playwright
+.playwright/
+
+# macOS
+.DS_Store
+
+# Reports & screenshots
+Reports/
+Screenshots/
+*.png
+ExtentReport.html
